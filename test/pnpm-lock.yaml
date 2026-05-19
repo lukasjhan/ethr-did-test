@@ -479,8 +479,8 @@ packages:
     resolution: {integrity: sha512-oV0jmFtUky6CXfkqehVvBP/LSWJ2sy4vWMioiENyJLePrBO/yKyV9OyJySfAKosh+RYkIl5zJCNZ8/4JncrpdA==}
     engines: {node: '>= 0.4'}
 
-  ws@8.17.0:
-    resolution: {integrity: sha512-uJq6108EgZMAl20KagGkzCKfMEjxmKvZHG7Tlq0Z6nOky7YF7aq4mOx6xK8TJ/i1LeK4Qus7INktacctDgY8Ow==}
+  ws@8.20.1:
+    resolution: {integrity: sha512-It4dO0K5v//JtTXuPkfEOaI3uUN87iYPnqo/ZzqCoG3g8uhA66QUMs/SrM0YK7/NAu+r4LMh/9dq2A7k+rHs+w==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -796,9 +796,9 @@ snapshots:
     dependencies:
       which-typed-array: 1.1.15
 
-  isomorphic-ws@5.0.0(ws@8.17.0):
+  isomorphic-ws@5.0.0(ws@8.20.1):
     dependencies:
-      ws: 8.17.0
+      ws: 8.20.1
 
   multibase@4.0.6:
     dependencies:
@@ -998,11 +998,11 @@ snapshots:
   web3-providers-ws@4.0.7:
     dependencies:
       '@types/ws': 8.5.3
-      isomorphic-ws: 5.0.0(ws@8.17.0)
+      isomorphic-ws: 5.0.0(ws@8.20.1)
       web3-errors: 1.2.0
       web3-types: 1.6.0
       web3-utils: 4.3.0
-      ws: 8.17.0
+      ws: 8.20.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -1075,7 +1075,7 @@ snapshots:
       gopd: 1.0.1
       has-tostringtag: 1.0.2
 
-  ws@8.17.0: {}
+  ws@8.20.1: {}
 
   ws@8.5.0: {}
 
